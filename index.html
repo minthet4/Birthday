@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ၁။ Intro အပိုင်း -->
+    <section id="intro">
+        <h2>✨ For Someone Very Special ✨</h2>
+        <h1>My Lovingly Nann 💜</h1>
+        <p>I made something special just for you...</p>
+    </section>
+
+    <!-- ၂။ လက်ဆောင်ပုံး အပိုင်း -->
+    <section id="gift" class="hide">
+        <div id="giftBox">
+            <img src="assets/images/giftbox.svg" alt="Gift">
+        </div>
+        <h2>Open, what inside 🙈</h2>
+    </section>
+
+    <!-- ၃။ ပဟေဠိဂိမ်း အပိုင်း -->
+    <div id="game" class="hide">
+        <h2>🧩 Solve the Puzzle </h2>
+        <div id="puzzle"></div>
+        <button id="resetBtn">🔄 Reset Game</button>
+    </div>
+
+    <!-- ၄။ ကိတ်မုန့် အပိုင်း -->
+    <div id="cakeSection" class="hide" style="text-align: center;">
+        <h2 style="color: #ff80ab; margin-bottom: 15px; text-shadow: 0 0 10px rgba(255,128,171,0.6);">
+            🎉 Congratulations! Here is your Birthday Cake! 🎂
+        </h2>
+        <div style="margin-bottom: 20px;">
+            <div style="font-size: 5rem; animation: bounceCake 1s infinite alternate;">🎂</div>
+        </div>
+        <button id="toSlideshowBtn" class="music-btn" style="padding: 12px 25px; font-size: 1.1rem;">
+            🎁 Open Slideshow & Wishes
+        </button>
+    </div>
+
+<!-- ၅။ Slideshow နှင့် ဆုတောင်းစာသား အပိုင်း -->
+<section id="slideshowSection" class="hide">
+
+    <!-- Background မှာ sticker.gif ၉ ခု လွင့်ပျံမည့် container -->
+    <div class="floating-stickers-bg">
+        <img src="assets/sticker/1.gif" class="fly-sticker small"
+            style="left: 10%; animation-duration: 6s; animation-delay: 0s;">
+        <img src="assets/sticker/2.gif" class="fly-sticker large"
+            style="left: 25%; animation-duration: 8s; animation-delay: 2s;">
+        <img src="assets/sticker/3.gif" class="fly-sticker medium"
+            style="left: 70%; animation-duration: 7s; animation-delay: 1s;">
+        <img src="assets/sticker/4.gif" class="fly-sticker large"
+            style="left: 85%; animation-duration: 9s; animation-delay: 3s;">
+        <img src="assets/sticker/5.gif" class="fly-sticker small"
+            style="left: 45%; animation-duration: 6s; animation-delay: 4s;">
+        <img src="assets/sticker/6.gif" class="fly-sticker medium"
+            style="left: 55%; animation-duration: 7.5s; animation-delay: 1.5s;">
+        <img src="assets/sticker/1.gif" class="fly-sticker medium"
+            style="left: 35%; animation-duration: 6.5s; animation-delay: 2.5s;">
+        <img src="assets/sticker/2.gif" class="fly-sticker small"
+            style="left: 80%; animation-duration: 8.5s; animation-delay: 1s;">
+        <img src="assets/sticker/3.gif" class="fly-sticker large"
+            style="left: 18%; animation-duration: 7.2s; animation-delay: 3.5s;">
+    </div>
+    <div class="heart-container">
+        <div class="heart-shape"></div>
+
+        <div class="heart-content">
+            <h2>Happy Birthday beautiful girl 💜</h2>
+
+            <div id="counter">
+                <span id="days">0</span> days
+                <span id="hours">0</span> hours
+                <span id="minutes">0</span> minutes
+                <span id="seconds">0</span> seconds
+            </div>
+
+            <!-- Slideshow ပုံများနှင့် တစ်ပုံချင်းစီအတွက် ဆုတောင်းစာသား + emoji.gif -->
+            <div class="slideshow-box">
+                <!-- ပုံ (၁) -->
+                <div class="slide-item fade">
+                    <img src="assets/photos/1.jpg" class="slide" alt="Memory 1">
+                    <p class="sweet-msg"> ကလေးလေး က ကိုကို မွေးနေ့မေ့နေတယ် ထင်နေတာလား! <img src="assets/sticker/1.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <!-- ပုံ (၂) -->
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/2.jpg" class="slide" alt="Memory 2">
+                    <p class="sweet-msg"> မမေ့ရဲပါဘူးနော် Wishing you a wonderful year ahead! <img src="assets/sticker/2.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <!-- ပုံ (၃) -->
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/3.jpg" class="slide" alt="Memory 3">
+                    <p class="sweet-msg">I like your style, that's so cool! <img src="assets/sticker/3.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/4.jpg" class="slide" alt="Memory 4">
+                    <p class="sweet-msg">ခိုးတွေ့ခဲ့ရတဲ့ အချိန်လေး !  <img src="assets/sticker/5.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/5.jpg" class="slide" alt="Memory 5">
+                    <p class="sweet-msg"> ကလေးငိုတာ မကြည့်ရက်ဘူး Don't cry anymore, I'll be there for you! <img src="assets/sticker/4.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/6.jpg" class="slide" alt="Memory 6">
+                    <p class="sweet-msg"> ပြုံးပြုံးလေးပဲ နေပါနော် Stay happy and keep smiling always! <img src="assets/sticker/6.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/7.jpg" class="slide" alt="Memory 7">
+                    <p class="sweet-msg">မျက်မှန်နဲ့ ပျို My lovingly glasses girl ! <img src="assets/sticker/7.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/8.jpg" class="slide" alt="Memory 8">
+                    <p class="sweet-msg">အထာကျတဲ့ မမ ! <img src="assets/sticker/8.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+                <div class="slide-item fade hide">
+                    <img src="assets/photos/9.jpg" class="slide" alt="Memory 9">
+                    <p class="sweet-msg">My favorite photo & wallpaper also ! <img src="assets/sticker/9.gif" class="inline-emoji"
+                            alt="emoji"></p>
+                </div>
+              
+            </div>
+
+            <h3 class="bday-title" style="margin-top: 15px;">Happy Birthday 🤍</h3>
+            <p class="signature">- Nann</p>
+
+            <!-- Next Photo ခလုတ် -->
+            <button id="nextSlideBtn" class="wish-btn"
+                style="padding: 8px 20px; font-size: 0.95rem; margin-top: 10px;">Next Photo ➡️</button>
+
+            <!-- မီးပန်းသွားမည့် ခလုတ် (ပုံတွေကုန်မှ ပေါ်မည်) -->
+            <button id="fireworkPageBtn" class="music-btn hide" style="margin-top: 15px;">🎆 View Fireworks!</button>
+        </div>
+    </div>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="assets/music/birthday-song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+</section>
+
+    <script src="assets/confetti.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

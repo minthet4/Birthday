@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fireworks & Birthday Wishes 🎆</title>
+    <link rel="stylesheet" href="fw.css">
+    <style>
+        .wish-container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: 10;
+            background: rgba(26, 9, 51, 0.85);
+            /* ခရမ်းရောင် Theme ပုံစံ */
+            padding: 30px;
+            border-radius: 20px;
+            border: 2px solid #ab47bc;
+            box-shadow: 0 0 30px rgba(186, 104, 200, 0.5);
+            max-width: 450px;
+            width: 90%;
+        }
+
+        .wish-container h1 {
+            color: #ff80ab;
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px rgba(255, 128, 171, 0.6);
+        }
+
+        /* Typewriter စာသားပုံစံ */
+        .wish-text {
+            color: #f3e5f5;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            min-height: 80px;
+            white-space: pre-wrap;
+            border-right: 2px solid #ff80ab;
+            /* Typewriter cursor ပုံစံ */
+            animation: blinkCursor 0.7s infinite;
+        }
+
+        @keyframes blinkCursor {
+            0% {
+                border-right-color: #ff80ab;
+            }
+
+            50% {
+                border-right-color: transparent;
+            }
+
+            100% {
+                border-right-color: #ff80ab;
+            }
+        }
+
+        .hide {
+            display: none !important;
+        }
+
+        .wish-btn {
+            background: linear-gradient(135deg, #ab47bc, #7b1fa2);
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+            box-shadow: 0 0 10px rgba(171, 71, 188, 0.5);
+        }
+
+        .wish-btn:hover {
+            background: linear-gradient(135deg, #ba68c8, #8e24aa);
+            box-shadow: 0 0 15px rgba(186, 104, 200, 0.8);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- မီးပန်းပြီးမှ ပေါ်လာမည့် ခလုတ် -->
+    <div style="position: fixed; bottom: 30px; width: 100%; text-align: center; z-index: 5;">
+        <button id="showWishBtn" class="wish-btn">💌 Read Special Birthday Wish</button>
+    </div>
+
+    <!-- မွေးနေ့ဆုတောင်း စာသားများ (Typewriter Effect ဖြင့် ပေါ်မည်) -->
+    <div id="wishBox" class="wish-container hide">
+        <h1>Happy Birthday to You! 🎉</h1>
+        <div id="typewriterText" class="wish-text"></div>
+        <button id="closeWishBtn" class="wish-btn" style="padding: 5px 15px; font-size: 0.9rem;">Close</button>
+    </div>
+
+    <script src="fwscript.js"></script>
+    <!-- မီးပန်းစာမျက်နှာအတွက် အလိုအလျောက် သီချင်းဖွင့်ရန်နှင့် အဆက်မပြတ် (Repeat) လုပ်ရန် -->
+    <audio id="fireworkMusic" autoplay loop>
+        <source src="assets/music/bb.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+</body>
+
+</html>

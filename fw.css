@@ -1,0 +1,8 @@
+body {
+    background-image: linear-gradient(to right top, #1f0537, #380c60, #55108c, #7413bb, #9612eb);
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    /* အလယ်ဗဟို ပိတ်ပြီး relative သုံးပေးပါ */
+}

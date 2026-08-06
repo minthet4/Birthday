@@ -1,0 +1,378 @@
+/* အထွေထွေ ပုံစံများ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* ပိုပြီးလင်းပြီး နူးညံ့တဲ့ ခရမ်းရောင် Gradient အရောင် (Light Purple Theme) */
+    background-image: linear-gradient(to right top, #3d1559, #5c228b, #7d33bc, #9c4be6, #b875ff);
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ဖျောက်ထားရန် Class */
+.hide {
+    display: none !important;
+}
+
+/* Intro နှင့် Gift အပိုင်း */
+#intro,
+#gift {
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+#intro h2 {
+    color: #e1bee7;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+#intro h1 {
+    color: #f3e5f5;
+    font-size: 2.5rem;
+    text-shadow: 0 0 15px rgba(220, 150, 255, 0.8);
+    margin-bottom: 10px;
+}
+
+#giftBox {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin-bottom: 15px;
+}
+
+#giftBox img {
+    width: 120px;
+    filter: drop-shadow(0 0 15px rgba(206, 147, 216, 0.8));
+}
+
+#giftBox:hover {
+    transform: scale(1.1);
+}
+
+/* ပဟေဠိဂိမ်း အပိုင်း */
+#game {
+    text-align: center;
+    background: rgba(60, 20, 100, 0.65);
+    /* ပိုလင်းသော ခရမ်းရောင်ဖန်သားပြင် */
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #ce93d8;
+    box-shadow: 0 0 30px rgba(206, 147, 216, 0.5);
+}
+
+#game h2 {
+    color: #f3e5f5;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+#puzzle {
+    width: 360px;
+    height: 360px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+    background: #512da8;
+    border: 4px solid #ab47bc;
+    border-radius: 10px;
+    margin: 0 auto 15px auto;
+}
+
+.tile {
+    width: 120px;
+    height: 120px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.tile.empty {
+    background: #311b92 !important;
+}
+
+#resetBtn,
+.music-btn {
+    background: linear-gradient(135deg, #ba68c8, #9c27b0);
+    /* ပိုတောက်ပသော ခရမ်းရောင်ခလုတ် */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    box-shadow: 0 0 12px rgba(186, 104, 200, 0.6);
+    transition: 0.3s;
+}
+
+#resetBtn:hover,
+.music-btn:hover {
+    background: linear-gradient(135deg, #ce93d8, #ab47bc);
+    box-shadow: 0 0 20px rgba(206, 147, 216, 0.9);
+}
+
+/* Slideshow နှင့် အသည်းပုံ အပိုင်း */
+.heart-container {
+    position: relative;
+    width: 380px;
+    padding: 40px 20px;
+    background: rgba(50, 15, 90, 0.8);
+    border: 2px solid #ce93d8;
+    border-radius: 25px;
+    box-shadow: 0 0 30px rgba(206, 147, 216, 0.5);
+    text-align: center;
+}
+
+.heart-content h2 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+#counter {
+    font-size: 0.9rem;
+    color: #e1bee7;
+    margin-bottom: 12px;
+    background: rgba(90, 30, 150, 0.5);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.sweet-msg {
+    font-size: 0.95rem;
+    color: #f3e5f5;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.bday-title {
+    color: #ff80ab;
+    font-size: 1.4rem;
+    margin-top: 10px;
+    text-shadow: 0 0 10px rgba(255, 128, 171, 0.7);
+}
+
+.signature {
+    color: #e1bee7;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Slideshow Box ပုံစံ */
+.slideshow-box {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #ba68c8;
+    background: rgba(40, 10, 70, 0.5);
+    padding: 10px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* ပုံများအားလုံး အရွယ်အစားတူညီစေရန် (Size ကိုက်စေရန်) */
+.slide {
+    width: 100%;
+    height: 220px;
+    /* လိုအပ်ပါက အမြင့်ကို ချက်ချင်းချိန်နိုင်သည် */
+    object-fit: cover;
+    /* ပုံပျက်မသွားဘဲ ဘောင်ထဲ အပြည့်လှပစွာ ဝင်စေရန် */
+    border-radius: 8px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Fade Animation */
+.fade {
+    animation: fadeEffect 1s ease-in-out;
+}
+
+@keyframes fadeEffect {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes bounceCake {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+#cakeSection {
+    animation: fadeIn 1s ease-in-out;
+    background: rgba(60, 20, 100, 0.75);
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid #ce93d8;
+    box-shadow: 0 0 30px rgba(206, 147, 216, 0.5);
+}
+.slide-item {
+    text-align: center;
+}
+
+.slideshow-box {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #ba68c8;
+    background: rgba(40, 10, 70, 0.5);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.slide {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+/* ပုံနှင့်အတူပါမည့် ဆုတောင်းစာသား */
+.sweet-msg {
+    font-size: 0.95rem;
+    color: #f3e5f5 !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* ထည့်သွင်းမည့် emoji.gif ၏ ပုံစံငယ် */
+.inline-emoji {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+}
+/* Next Photo ခလုတ်အတွက် လှပသော ဒီဇိုင်းသစ် */
+#nextSlideBtn {
+    background: linear-gradient(135deg, #ba68c8, #7b1fa2);
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 0 15px rgba(186, 104, 200, 0.6);
+    transition: all 0.3s ease;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* Mouse တင်လိုက်သည့်အခါ (Hover Effect) */
+#nextSlideBtn:hover {
+    background: linear-gradient(135deg, #ce93d8, #9c27b0);
+    box-shadow: 0 0 25px rgba(206, 147, 216, 0.9);
+    transform: translateY(-2px);
+}
+
+/* နှိပ်လိုက်သည့်အခါ (Active Effect) */
+#nextSlideBtn:active {
+    transform: translateY(1px);
+    box-shadow: 0 0 10px rgba(186, 104, 200, 0.5);
+}
+/* Background တစ်ခုလုံးကို နေရာယူစေရန် */
+.floating-stickers-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    /* Mouse နှိပ်လို့မရအောင် (Content ကို မထိခိုက်စေရန်) လုပ်ထားသည် */
+    overflow: hidden;
+    z-index: 1;
+    /* Card တွေရဲ့ အောက်ဘက် background မှာ ရှိနေစေရန် */
+}
+
+/* လွင့်ပျံမည့် Sticker လေးများ၏ ပုံစံ */
+.fly-sticker {
+    position: absolute;
+    bottom: -50px;
+    width: 35px;
+    height: 35px;
+    opacity: 0.7;
+    animation: flyUp linear infinite;
+}
+
+/* အောက်မှ အပေါ်သို့ လွင့်ပျံသွားမည့် Animation */
+@keyframes flyUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-105vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Slideshow ပင်မကတ်ပြားကို sticker များအပေါ်တွင် ပေါ်နေစေရန် z-index မြှင့်ထားခြင်း */
+#slideshowSection .heart-container {
+    position: relative;
+    z-index: 2;
+}
+/* မူလ fly-sticker ပုံစံ */
+.fly-sticker {
+    position: absolute;
+    bottom: -50px;
+    opacity: 0.75;
+    animation: flyUp linear infinite;
+}
+
+/* အရွယ်အစား အမျိုးမျိုး (Random Sizes) */
+.fly-sticker.small {
+    width: 55px;
+    height: 55px;
+}
+
+.fly-sticker.medium {
+    width: 64px;
+    height: 64px;
+}
+
+.fly-sticker.large {
+    width: 77px;
+    height: 77px;
+}
