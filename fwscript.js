@@ -347,7 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const closeWishBtn = document.getElementById("closeWishBtn");
     const typewriterTextEl = document.getElementById("typewriterText");
 
-    const message = "May this special day bring you endless joy, happiness, and all the love you deserve. Forgive me for any mistakes I've made. Thank you for being such a wonderful person in my life. Have an amazing year ahead! 💜✨ To my lovely Nann!";
+    const message = "Wishing a very happy birthday to the most gorgeous girl. Hope your day is as amazing as your smile. Sending warm wishes to the person who makes my heart race.";
     
     let timer = null;
 

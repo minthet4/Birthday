@@ -169,7 +169,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // ၈။ Counter အလုပ်လုပ်မည့် အပိုင်း
-    const birthDate = new Date("2007-08-07T00:00:00");
+    const birthDate = new Date("2003-08-21T00:00:00");
     function updateCounter() {
         const now = new Date();
         const diff = now - birthDate;
